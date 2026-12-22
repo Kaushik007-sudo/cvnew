@@ -10,10 +10,14 @@
   },
   "dependencies": {
     "@jvmr/pptx-to-html": "^1.1.2",
+    "lucide-react": "^1.31.0",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "three": "^0.188.0"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
     "vite": "latest"
   }
 }

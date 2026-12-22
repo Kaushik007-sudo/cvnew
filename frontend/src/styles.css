@@ -131,6 +131,13 @@ nav{display:flex; align-items:center; justify-content:space-between; gap:24px;}
 .nav-cta{display:flex; align-items:center; gap:14px;}
 .burger{display:none; font-size:1.4rem; cursor:pointer; color:var(--text);}
 
+@media (min-width:901px) and (max-width:1080px){
+  nav{gap:16px;}
+  .nav-links{gap:18px;}
+  .nav-links a{font-size:.86rem; white-space:nowrap;}
+  .logo, .nav-cta .btn{white-space:nowrap;}
+}
+
 @media (max-width: 900px){
   .nav-links{
     position:fixed; top:0; right:-100%; height:100vh; width:78%; max-width:320px;
