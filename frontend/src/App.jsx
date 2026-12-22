@@ -61,6 +61,12 @@ export default function App() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // Links from other pages (such as /#contact) arrive before the section exists.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: 'instant' });
+  }, []);
+
   useEffect(() => {
     if (!chatOpen) return undefined;
     const closeOnOutsideClick = (event) => {
@@ -243,9 +249,9 @@ export default function App() {
       <a href="#" className="logo">Kaushik <span>Das</span></a>
       <ul className={`nav-links${menuOpen ? " open" : ""}`} id="navLinks">
         <li><a href="#about" onClick={closeMenu}>About</a></li>
-        <li><a href="/edtech" onClick={closeMenu}>EdTech</a></li>
         <li><a href="#workflow" onClick={closeMenu}>Workflow</a></li>
         <li><a href="/my-projects" onClick={closeMenu}>My Projects</a></li>
+        <li><a href="/3d-games" onClick={closeMenu}>3D games</a></li>
         <li><a href="#mlwork" onClick={closeMenu}>ML Work</a></li>
         <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
       </ul>
