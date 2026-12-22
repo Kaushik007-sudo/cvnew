@@ -92,7 +92,7 @@ export default function RedlineReignGame({ onExit }: { onExit: () => void }) {
         created.resize(container.clientWidth, container.clientHeight);
         setEngine(created);
       } catch (error) {
-        console.error("Redline Reign could not start", error);
+        console.error("Violet Velocity could not start", error);
         setFailed(true);
       }
     }, 0);
@@ -125,7 +125,7 @@ export default function RedlineReignGame({ onExit }: { onExit: () => void }) {
           engine.startRace();
         }
       } catch (error) {
-        console.error("Redline Reign could not load the level", error);
+        console.error("Violet Velocity could not load the level", error);
         setFailed(true);
       }
     }, 40);
@@ -272,7 +272,7 @@ export default function RedlineReignGame({ onExit }: { onExit: () => void }) {
     >
       <canvas
         ref={canvas}
-        aria-label="Redline Reign race view"
+        aria-label="Violet Velocity race view"
         className="absolute inset-0 block size-full touch-none"
       />
 
@@ -325,7 +325,7 @@ export default function RedlineReignGame({ onExit }: { onExit: () => void }) {
               onClick={action as () => void}
               className={`min-w-64 rounded-xl px-6 py-3.5 font-black ${
                 index === 0
-                  ? "bg-rose-600 hover:bg-rose-500"
+                  ? "bg-violet-600 hover:bg-violet-500"
                   : "border border-white/25 bg-white/10 hover:bg-white/20"
               }`}
             >
@@ -353,7 +353,7 @@ export default function RedlineReignGame({ onExit }: { onExit: () => void }) {
         >
           <LoaderCircle
             aria-hidden="true"
-            className="animate-spin text-rose-500"
+            className="animate-spin text-violet-400"
             size={34}
           />
           <p className="font-display text-xl font-black italic">

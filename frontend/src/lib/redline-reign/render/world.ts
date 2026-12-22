@@ -705,7 +705,7 @@ function buildStartGate(
   const beam = new Mesh(new BoxGeometry(width + 0.9, 3.1, 0.8), frame);
   beam.position.y = 8.2;
   const sign = createSignTexture(
-    ["REDLINE REIGN", `LEVEL ${track.level}  /  ${track.name.toUpperCase()}`],
+    ["VIOLET VELOCITY", `LEVEL ${track.level}  /  ${track.name.toUpperCase()}`],
     track.environment.accents[0],
   );
   const face = new Mesh(
@@ -909,7 +909,7 @@ function buildBillboards(
 ) {
   const [a, b, c] = environment.accents;
   const signs = [
-    createSignTexture(["REDLINE REIGN", "RULE THE ROAD"], a),
+    createSignTexture(["VIOLET VELOCITY", "RULE THE ROAD"], a),
     createSignTexture(["VOLTRIX", "ENERGY FOR THE BRAVE"], b),
     createSignTexture(["SUBHA PRASAD", "SUBHAPRASAD.COM"], c),
     createSignTexture(["NIGHTGRIP", "TYRES THAT BITE"], a, false),

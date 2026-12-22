@@ -81,7 +81,7 @@ function GameLauncher() {
   return (
     <>
       <div className="g3d-poster">
-        <img src={posterImage} alt="A sports car racing through a neon city at night in Redline Reign" />
+        <img src={posterImage} alt="A sports car racing through a neon city at night in Violet Velocity" />
         <div className="g3d-poster-action">
           <button type="button" className="btn btn-primary" ref={startButton} onClick={() => setOpen(true)}>
             <span><i className="fa-solid fa-play"></i> Start game</span>
@@ -89,7 +89,7 @@ function GameLauncher() {
         </div>
       </div>
       {open && createPortal(
-        <div className="g3d-stage" role="dialog" aria-modal="true" aria-label="Redline Reign">
+        <div className="g3d-stage" role="dialog" aria-modal="true" aria-label="Violet Velocity">
           <Suspense fallback={<div className="g3d-loading" role="status"><i className="fa-solid fa-spinner fa-spin"></i> Loading game…</div>}>
             <RedlineReignStage onExit={() => setOpen(false)} />
           </Suspense>
@@ -106,10 +106,10 @@ export default function ThreeDGamesPage() {
   const closeMenu = () => setMenuOpen(false);
 
   useEffect(() => {
-    document.title = '3D Games | Redline Reign — Kaushik Das';
+    document.title = '3D Games | Violet Velocity — Kaushik Das';
     const description = document.querySelector('meta[name="description"]');
     if (description) {
-      description.content = 'Play Redline Reign, a free 3D street racing game in your browser. Race five rivals across six tracks, drift for nitro, and unlock faster cars.';
+      description.content = 'Play Violet Velocity, a free 3D street racing game in your browser. Race five rivals across six tracks, drift for nitro, and unlock faster cars.';
     }
   }, []);
 
@@ -158,10 +158,10 @@ export default function ThreeDGamesPage() {
           <div className="g3d-game-head">
             <div>
               <div className="sec-tag">Street racing</div>
-              <h2 id="redline-title">Redline Reign</h2>
+              <h2 id="redline-title">Violet Velocity</h2>
               <p>Street racing across six tracks. Beat five rivals, drift for nitro, and unlock faster cars.</p>
             </div>
-            <ShareButton title="Redline Reign" />
+            <ShareButton title="Violet Velocity" />
           </div>
 
           <GameLauncher />
