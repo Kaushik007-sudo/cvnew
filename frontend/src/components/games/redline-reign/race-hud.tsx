@@ -206,7 +206,7 @@ export default function RaceHud({
                   dots.current[index] = node;
                 }}
                 r={index ? 3 : 4.2}
-                fill={index ? "#ff4d5e" : "#27e0ff"}
+                fill={index ? "#a78bfa" : "#37e6e6"}
                 stroke="#05070c"
                 strokeWidth="1"
               />
@@ -270,9 +270,9 @@ export default function RaceHud({
             />
             <defs>
               <linearGradient id="redline-dial" x1="0" x2="1" y1="0" y2="0">
-                <stop offset="0" stopColor="#27e0ff" />
-                <stop offset="0.6" stopColor="#ffb02e" />
-                <stop offset="1" stopColor="#ff2440" />
+                <stop offset="0" stopColor="#37e6e6" />
+                <stop offset="0.6" stopColor="#3b9dff" />
+                <stop offset="1" stopColor="#8b5cff" />
               </linearGradient>
             </defs>
           </svg>
@@ -326,7 +326,7 @@ export default function RaceHud({
         </div>
         <div
           ref={drift}
-          className="text-2xl text-amber-300 opacity-0 transition-opacity"
+          className="text-2xl text-violet-300 opacity-0 transition-opacity"
         />
       </div>
 
@@ -368,7 +368,7 @@ export default function RaceHud({
             </button>
             <button
               type="button"
-              className={`${pad} size-16 border-amber-300/60 text-xs`}
+              className={`${pad} size-16 border-violet-300/70 bg-violet-500/40 text-xs`}
               {...holdProps("drift")}
             >
               DRIFT

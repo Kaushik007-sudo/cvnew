@@ -1,6 +1,6 @@
-/** Static data for Redline Reign: tracks (levels), cars, and driver ranks. */
+/** Static data for Violet Velocity: tracks (levels), cars, and driver ranks. */
 
-export const GAME_NAME = "Redline Reign";
+export const GAME_NAME = "Violet Velocity";
 
 export type SceneryKind = "city" | "coast" | "canyon" | "alpine" | "crown";
 
@@ -86,7 +86,7 @@ export const TRACKS: TrackDefinition[] = [
       [-520, 40, 0],
     ],
     tunnels: [],
-    card: "linear-gradient(135deg,#0b1030,#3b1a6b 55%,#e0338f)",
+    card: "linear-gradient(135deg,#0b1030,#4a2fb0 55%,#3b9dff)",
     environment: {
       scenery: "city",
       night: true,
@@ -105,7 +105,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0x14161f,
       verge: 0x2b2e3b,
       barrier: 0x3c4152,
-      accents: [0xff2e88, 0x23d5ff, 0xffb02e],
+      accents: [0x8b5cff, 0x37e6e6, 0x3b9dff],
       exposure: 1.15,
     },
   },
@@ -154,7 +154,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0x6f9a4a,
       verge: 0xcdb48a,
       barrier: 0xe8e4da,
-      accents: [0xff6b4a, 0x19b7c9, 0xffd166],
+      accents: [0x7c5cff, 0x19b7c9, 0xffd166],
       exposure: 0.95,
     },
   },
@@ -204,7 +204,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0xb5552f,
       verge: 0xc27a4c,
       barrier: 0xd9cbb8,
-      accents: [0xe63b2e, 0xffc145, 0xffffff],
+      accents: [0x6d4aff, 0xffc145, 0xffffff],
       exposure: 0.88,
     },
   },
@@ -258,7 +258,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0xc9d8e6,
       verge: 0xc3d1de,
       barrier: 0x8b98a6,
-      accents: [0xe5383b, 0x1d7fd1, 0xffffff],
+      accents: [0x6d4aff, 0x1d7fd1, 0xffffff],
       exposure: 0.8,
     },
   },
@@ -309,7 +309,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0x0e1418,
       verge: 0x222b32,
       barrier: 0x35424c,
-      accents: [0x2affc6, 0xff3d6e, 0x4d7cff],
+      accents: [0x2affc6, 0x9b6bff, 0x4d7cff],
       exposure: 1.2,
     },
   },
@@ -318,7 +318,7 @@ export const TRACKS: TrackDefinition[] = [
     level: 6,
     name: "Skyline Crown",
     location: "Above the clouds",
-    tagline: "The final reign. Only one leaves first.",
+    tagline: "The final run. Only one leaves first.",
     laps: 3,
     rivalPace: 0.985,
     roadHalfWidth: 8.5,
@@ -362,7 +362,7 @@ export const TRACKS: TrackDefinition[] = [
       ground: 0x6b3f78,
       verge: 0x2a2140,
       barrier: 0x3a2d5c,
-      accents: [0xffc24a, 0xb45bff, 0x35e0ff],
+      accents: [0xff5cc8, 0x8b5cff, 0x35e0ff],
       exposure: 1.05,
     },
   },
@@ -374,7 +374,7 @@ export const CARS: CarDefinition[] = [
     name: "Kestrel S2",
     className: "Street tuner",
     unlockRank: 1,
-    color: 0x1177ff,
+    color: 0x9a3dff,
     topSpeed: 73,
     acceleration: 17,
     grip: 34,
@@ -386,7 +386,7 @@ export const CARS: CarDefinition[] = [
     name: "Brute 77",
     className: "Muscle",
     unlockRank: 2,
-    color: 0xff5a1f,
+    color: 0xff2f92,
     topSpeed: 78,
     acceleration: 19,
     grip: 33,
@@ -410,7 +410,7 @@ export const CARS: CarDefinition[] = [
     name: "Seraph X1",
     className: "Hypercar",
     unlockRank: 6,
-    color: 0xe0102f,
+    color: 0x00bfd0,
     topSpeed: 89,
     acceleration: 23,
     grip: 40,
@@ -422,7 +422,7 @@ export const CARS: CarDefinition[] = [
 export const RIVALS = [
   { name: "Riya Blaze", color: 0xffc400, shape: "gt" },
   { name: "Kai Storm", color: 0x18c36b, shape: "tuner" },
-  { name: "Vex", color: 0x8b2bff, shape: "hyper" },
+  { name: "Vex", color: 0xff5a1f, shape: "hyper" },
   { name: "Nova Sen", color: 0xf2f4f8, shape: "muscle" },
   { name: "Duke Raven", color: 0x15171c, shape: "gt" },
 ] as const;
@@ -435,7 +435,7 @@ export const RANKS = [
   { title: "Pro Driver", xp: 2500 },
   { title: "Elite", xp: 3800 },
   { title: "Legend", xp: 5500 },
-  { title: "Redline Royalty", xp: 8000 },
+  { title: "Velocity Royalty", xp: 8000 },
 ] as const;
 
 export function getTrack(id: string) {

@@ -70,7 +70,7 @@ function CarStats({ car }: { car: CarDefinition }) {
           <dt className="text-white/65">{label}</dt>
           <dd className="h-1.5 overflow-hidden rounded-full bg-white/15">
             <div
-              className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-rose-500 transition-[width] duration-300"
+              className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-violet-500 transition-[width] duration-300"
               style={{ width: `${Math.round(share * 100)}%` }}
             />
           </dd>
@@ -123,7 +123,7 @@ export default function RaceMenu({
       <div className="flex items-start justify-between gap-4">
         <div>
           <h2 className="font-display text-2xl font-black italic leading-none tracking-tight sm:text-4xl">
-            REDLINE <span className="text-rose-500">REIGN</span>
+            VIOLET <span className="text-violet-400">VELOCITY</span>
           </h2>
           <div className="mt-3 w-52 sm:w-64">
             <p className="flex justify-between text-xs font-bold">
@@ -136,7 +136,7 @@ export default function RaceMenu({
             </p>
             <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/20">
               <div
-                className="h-full rounded-full bg-amber-300"
+                className="h-full rounded-full bg-cyan-300"
                 style={{ width: `${Math.round(rankShare * 100)}%` }}
               />
             </div>
@@ -251,7 +251,7 @@ export default function RaceMenu({
             type="button"
             onClick={onStart}
             disabled={!carReady}
-            className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-rose-600 px-5 py-3.5 font-display text-lg font-black italic hover:bg-rose-500 disabled:cursor-not-allowed disabled:bg-white/15 disabled:text-white/75"
+            className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-violet-600 px-5 py-3.5 font-display text-lg font-black italic hover:bg-violet-500 disabled:cursor-not-allowed disabled:bg-white/15 disabled:text-white/75"
           >
             {carReady ? (
               <>

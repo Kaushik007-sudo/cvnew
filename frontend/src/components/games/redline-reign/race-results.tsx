@@ -75,7 +75,7 @@ export default function RaceResults({
               {news.map((item) => (
                 <li
                   key={String(item)}
-                  className="rounded-xl bg-amber-300 px-3 py-2 text-slate-950"
+                  className="rounded-xl bg-cyan-300 px-3 py-2 text-slate-950"
                 >
                   {item}
                 </li>
@@ -88,7 +88,7 @@ export default function RaceResults({
                 type="button"
                 autoFocus
                 onClick={() => onNext(nextTrackId)}
-                className="rounded-xl bg-rose-600 px-5 py-3.5 font-display text-lg font-black italic hover:bg-rose-500"
+                className="rounded-xl bg-violet-600 px-5 py-3.5 font-display text-lg font-black italic hover:bg-violet-500"
               >
                 Next level
               </button>
