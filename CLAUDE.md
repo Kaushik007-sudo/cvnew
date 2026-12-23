@@ -12,17 +12,25 @@ Portfolio site of Kaushik Das: a React site plus a small chatbot API, deployed t
 
 ## Agents
 
-Defined in `.claude/agents/`. Give each piece of work to the one that owns it:
+Defined in `.claude/agents/`. Each is an expert in one area; give the work to its owner:
 
-| Agent | Owns |
+| Agent | Expert in |
 |---|---|
-| `site-builder` | Pages, layout, styling, navigation, SEO tags, contact form |
-| `content-editor` | Facts and wording about Kaushik, on every page and in both CVs |
-| `chatbot-engineer` | `backend/`, `api/`, the chat widget, the knowledge base |
-| `games-engineer` | The `/3d-games` page and the games |
-| `site-reviewer` | Checks finished work before it is pushed. Changes no files |
+| `ui-designer` | How it looks: layout, type, colour, motion, phone design |
+| `site-builder` | How it works: React, pages, forms, accessibility, bugs |
+| `content-editor` | What it says: facts, headlines, project stories, CVs |
+| `seo-speed-expert` | How it is found and how fast it loads: search, link previews, images, bundle |
+| `chatbot-engineer` | "Ask Kaushik": `backend/`, `api/`, knowledge base, chat widget |
+| `games-engineer` | `/3d-games` and the games |
+| `site-reviewer` | The final check. Changes no site files |
 
-Work that crosses areas goes in this order: content, then the builder or engineer, then the reviewer. Two agents never edit the same file at the same time.
+Order for work that crosses areas: content, design, build, search and speed, review. If the reviewer says "Not ready", the owner of each problem fixes it and the reviewer looks again. Two agents never edit the same file at the same time.
+
+They share:
+
+- `frontend/DESIGN.md`: what "premium" means here, page by page.
+- `.claude/BACKLOG.md`: known problems, each with its owner. Start here when asked "what next?".
+- `.claude/tools/check-site.mjs`: opens each page at phone and desktop width, measures it and saves screenshots. Needs Chrome and Node 22 or newer.
 
 ## Rules everywhere
 
@@ -30,5 +38,5 @@ Work that crosses areas goes in this order: content, then the builder or enginee
 - API keys stay in `backend/.env` or Vercel's environment variables. Never in `frontend/`, never committed.
 - Work on `subha-dev`, not `main`. Commit, push and deploy only when the owner asks.
 - Other sessions may be working in this folder. Run `git status` first; leave changes you did not make alone, and do not stash, reset or switch branches over them.
-- There are no automated tests or linter. Before you finish a frontend change, run `npm run build` in `frontend/` and look at the page in a browser at phone and desktop width.
+- There are no automated tests or linter. Before you finish a frontend change, run `npm run build` in `frontend/`, run the check tool, and look at the page at phone and desktop width.
 - When behaviour changes, update the matching `CLAUDE.md` or `README.md` in the same change.
