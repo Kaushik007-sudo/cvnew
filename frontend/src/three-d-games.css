@@ -7,7 +7,9 @@ section.g3d-hero{padding-top:160px; padding-bottom:50px;}
 .g3d-hero .grad{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent;}
 .g3d-hero .lead{font-size:1.08rem; max-width:560px;}
 
-section.g3d-game{padding-bottom:90px;}
+.g3d-jump{display:flex; flex-wrap:wrap; gap:12px; margin-top:26px;}
+
+section.g3d-game{padding-top:40px; padding-bottom:70px; scroll-margin-top:60px;}
 .g3d-game-head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:28px;}
 .g3d-game-head h2{font-size:clamp(1.8rem,3vw,2.5rem); font-weight:700; margin-bottom:10px;}
 .g3d-share{position:relative; flex-shrink:0;}
@@ -37,7 +39,7 @@ section.g3d-game{padding-bottom:90px;}
 .g3d-card li strong{display:block; color:var(--text); font-family:'Sora',sans-serif; font-weight:600;}
 .g3d-level{
   width:44px; height:44px; flex-shrink:0; display:grid; place-items:center; border-radius:12px;
-  color:#fff; font-family:'Sora',sans-serif; font-weight:700; text-shadow:0 1px 4px rgba(0,0,0,.8);
+  background:var(--grad); color:#fff; font-family:'Sora',sans-serif; font-weight:700; text-shadow:0 1px 4px rgba(0,0,0,.8);
 }
 
 .g3d-stage{position:fixed; inset:0; z-index:200; background:#05070c; overscroll-behavior:none;}
